@@ -1,0 +1,35 @@
+# Byte-compiled / optimised / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.env/
+
+# MNIST data files (downloaded at runtime)
+mnist_from_scratch/01_data/raw/
+mnist_from_scratch/01_data/*.gz
+mnist_from_scratch/01_data/*.idx*
+
+# Saved model weights
+mnist_from_scratch/06_deploy/saved_models/
+*.npz
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Matplotlib output
+*.png
+*.jpg
+
+# Jupyter
+.ipynb_checkpoints/
